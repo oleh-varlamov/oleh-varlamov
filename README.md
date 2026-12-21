@@ -8,7 +8,7 @@ I combine visual design, artificial intelligence and automation to create digita
 
 ## Professional Background
 
-- 2+ years of graphic design experience
+- 3+ years of graphic design experience
 - 200+ completed commercial projects
 - Experience working with 100+ clients
 - AI-assisted software and product development
